@@ -1,4 +1,121 @@
 ad_scraped_on,ad_id,make,model,year,mileage,fuel_type,engine_capacity,transmission,city,price
+2026-12-10,12357509,Nissan,Dayz X,2015,130000,Petrol,660,Automatic,Lahore,2300000.0
+2026-12-10,12357502,Honda,City 6th (GM4) Generation 1.5L ASPIRE CVT,2022,55000,Petrol,1500,Automatic,Lahore,4890000.0
+2026-12-10,12340342,Toyota,Yaris ATIV X CVT 1.5,2020,62354,Petrol,1500,Automatic,Karachi,4000000.0
+2026-12-10,12195667,Honda,Vezel Hybrid Z Honda Sensing,2018,70531,Hybrid,1500,Automatic,Lahore,6200000.0
+2026-12-10,12357497,Nissan,Dayz X,2024,25000,Petrol,660,Automatic,Lahore,3950000.0
+2026-12-10,12357494,Toyota,C-HR G-LED,2017,85000,Hybrid,1800,Automatic,Karachi,6500000.0
+2026-12-10,12357275,Honda,Civic Oriel 1.8 i-VTEC CVT,2021,15000,Petrol,1800,Automatic,Islamabad,6800000.0
+2026-12-10,12294680,KIA,Sportage AWD,2021,154966,Petrol,2000,Automatic,Lahore,5200000.0
+2026-12-10,12194585,Daihatsu,Cuore CX,2007,106480,Petrol,800,Manual,Karachi,950000.0
+2026-12-10,12084158,Honda,Civic Oriel 1.8 i-VTEC CVT,2021,48000,Petrol,1800,Automatic,Islamabad,6600000.0
+2026-12-10,12357511,Suzuki,Alto VXR,2021,129000,Petrol,660,Manual,Multan,2400000.0
+2026-12-10,12357510,Toyota,Hiace,2017,200000,Petrol,2000,Automatic,Rawalpindi,6100000.0
+2026-12-10,12357507,Suzuki,Mehran VX,1992,200000,Petrol,800,Manual,Karachi,250000.0
+2026-12-10,12357505,Mercedes,Benz E Class,1982,132000,Diesel,2400,Manual,Karachi,2250000.0
+2026-12-10,12357504,Suzuki,Alto VXR,2010,100000,Petrol,1000,Manual,Sialkot,1250000.0
+2026-12-10,12357501,Suzuki,Bolan VX Euro II,2018,80000,Petrol,800,Manual,Haripur,1400000.0
+2026-12-10,12244301,Suzuki,Every Wagon PZ Turbo,2015,94000,Petrol,660,Automatic,Karachi,2395000.0
+2026-12-10,12237619,DFSK,Glory 580 Pro,2021,41500,Petrol,1500,Automatic,Rawalpindi,3695000.0
+2026-12-10,12357487,Toyota,Passo,2014,150000,Petrol,1000,Automatic,Lahore,2250000.0
+2026-12-10,12231008,Hyundai,Santro Club,2003,149491,Petrol,1000,Manual,Islamabad,1050000.0
+2026-12-10,12357498,Hyundai,Elantra GLS,2022,40000,Petrol,2000,Automatic,Islamabad,6350000.0
+2026-12-10,12357495,Suzuki,Wagon R VXR,2019,100000,Petrol,1000,Manual,Abbottabad,3500000.0
+2026-12-10,12230879,Honda,Civic 6th (EJ) Generation VTi 1.6,1999,199999,Petrol,1600,Manual,Sahiwal,900000.0
+2026-12-10,12357490,Suzuki,Mehran VX Euro II,2016,50000,Petrol,796,Manual,Lahore,1350000.0
+2026-12-10,11690820,Tank,500 HEV,2026,1,Hybrid,2000,Automatic,Karachi,18000000.0
+2026-12-10,12357474,BYD,Shark 6 Premium,2025,20000,PHEV,1500,Automatic,Lahore,19000000.0
+2026-12-10,12357471,JAC,T9 Hunter,2025,22000,Diesel,2000,Automatic,Lahore,9900000.0
+2026-12-10,12333392,Honda,Vezel Hybrid Z,2014,135000,Hybrid,1500,Automatic,Islamabad,4495000.0
+2026-12-10,12340100,Honda,City 6th (GM4) Generation 1.5L ASPIRE CVT,2022,53100,Petrol,1500,Automatic,Lahore,5400000.0
+2026-12-10,12357457,Suzuki,Alto VXL AGS,2021,60000,Petrol,660,Automatic,Islamabad,2850000.0
+2026-12-10,12357488,Daihatsu,Hijet,2010,52000,Petrol,660,Automatic,Lahore,1750000.0
+2026-12-10,12357486,Daihatsu,Mira G SA III,2023,51000,Petrol,660,Automatic,Karachi,3600000.0
+2026-12-10,12357485,Daihatsu,Cuore CL,2006,80000,Petrol,800,Manual,Mian Wali,950000.0
+2026-12-10,12357483,KIA,Picanto 1.0 AT,2025,30000,Petrol,1000,Automatic,Lahore,3650000.0
+2026-12-10,12357482,Suzuki,Mehran VXR,1992,99020,Petrol,800,Manual,Rawalpindi,250000.0
+2026-12-10,12357450,Suzuki,Cultus VXR,2004,400000,Petrol,1000,Manual,Mandi bahauddin,925000.0
+2026-12-10,12278870,Honda,City 6th (GM4) Generation 1.5L ASPIRE CVT,2023,56000,Petrol,1500,Automatic,Lahore,5250000.0
+2026-12-10,12357480,Daihatsu,Mira X,2017,91000,Petrol,660,Automatic,Karachi,2900000.0
+2026-12-10,12357476,Toyota,Land Cruiser ZX,2019,66000,Petrol,4600,Automatic,Islamabad,6767648.2620689655
+2026-12-10,12357473,KIA,Stonic EX+,2022,22000,Petrol,1400,Automatic,Islamabad,5200000.0
+2026-12-10,12276239,Suzuki,Liana RXi,2007,216000,Petrol,1300,Manual,Multan,1100000.0
+2026-12-10,12357466,Suzuki,Mehran VXR Euro II,2018,10000,Petrol,796,Manual,Charsadda,1550000.0
+2026-12-10,12331502,Suzuki,Mehran VXR Euro II,2015,47500,Petrol,800,Manual,Lahore,1370000.0
+2026-12-10,12357464,Honda,Civic 8th (FD) Generation VTi Oriel 1.8 i-VTEC,2006,100000,Petrol,1800,Manual,Chichawatni,2075000.0
+2026-12-10,12169427,Daihatsu,Mira X,2015,100000,Petrol,660,Automatic,Islamabad,2385000.0
+2026-12-10,12357433,Toyota,Corolla DX Saloon,1986,230000,Petrol,1300,Manual,Haripur,1050000.0
+2026-12-10,12054638,Toyota,Corolla XLi VVTi,2012,165000,Petrol,1300,Manual,Islamabad,2570000.0
+2026-12-10,12357463,Honda,Civic Oriel 1.8 i-VTEC CVT,2018,80000,Petrol,1800,Automatic,Lahore,4650000.0
+2026-12-10,12357460,Daihatsu,Cuore CL,2004,100000,Petrol,800,Manual,Karachi,680000.0
+2026-12-10,12357402,Honda,Civic 9th (FB) Generation VTi Oriel Prosmatec 1.8 i-VTEC,2012,186000,Petrol,1800,Automatic,Rawalpindi,3690000.0
+2026-12-10,12345978,Toyota,Fortuner 2.7 V,2022,30000,Petrol,2700,Automatic,Lahore,13899999.0
+2026-12-10,12340314,Honda,BR-V i-VTEC S,2018,56005,Petrol,1500,Automatic,Karachi,3300000.0
+2026-12-10,12313411,Toyota,Premio X 1.8,2005,307934,Petrol,1800,Automatic,Islamabad,2600000.0
+2026-12-10,12240446,Daihatsu,Taft G Turbo,2023,28000,Petrol,660,Automatic,Lahore,4700000.0
+2026-12-10,12357459,Suzuki,Mehran VXR Euro II,2018,65000,Petrol,796,Manual,Lahore,1450000.0
+2026-12-10,12164984,Honda,N Wgn G,2023,21000,Petrol,660,Automatic,Bahawalpur,3950000.0
+2026-12-10,12313419,Toyota,Vitz B 1.0,2010,126140,Petrol,1000,Automatic,Karachi,1780000.0
+2026-12-10,12357458,Hyundai,Santro Plus,2002,150000,Petrol,1000,Manual,Kot Momin,969999.0
+2026-12-10,12357439,KIA,Stonic EX+,2022,39000,Petrol,1400,Automatic,Karachi,3599000.0
+2026-12-10,12168132,Suzuki,Cultus VX,2005,155836,Petrol,1000,Manual,Islamabad,780000.0
+2026-12-10,12357454,Daihatsu,Mira ES,2015,91000,Petrol,660,Automatic,Karachi,2675000.0
+2026-12-10,12263064,Honda,Civic Oriel 1.8 i-VTEC CVT,2021,70000,Petrol,1800,Automatic,Lahore,6375000.0
+2026-12-10,12340322,Honda,Civic 11th (FE) Generation Oriel,2024,43413,Petrol,1500,Automatic,Karachi,7700000.0
+2026-12-10,12233948,Hyundai,Tucson FWD A/T GLS,2024,30518,Petrol,2000,Automatic,Lahore,7350000.0
+2026-12-10,12357448,Suzuki,Cultus,2010,50000,Petrol,1000,Manual,Khairpur Tamewali,1150000.0
+2026-12-10,12357446,Suzuki,Alto X,2011,120000,Petrol,660,Automatic,Karachi,1500000.0
+2026-12-10,12100291,Hyundai,Tucson AWD A/T Ultimate,2021,34000,Petrol,2000,Automatic,Lahore,6850000.0
+2026-12-10,12357443,Suzuki,Khyber GA,1996,35032,Petrol,1000,Manual,Islamabad,950000.0
+2026-12-10,12357431,Toyota,Fortuner GR-S,2025,20000,Diesel,2800,Automatic,Daska,20400000.0
+2026-12-10,12357444,Hyundai,Tucson FWD A/T GLS Sport,2024,25000,Petrol,2000,Automatic,Faisalabad,7600000.0
+2026-12-10,12147581,Toyota,Corolla Altis Grande CVT-i 1.8,2015,98000,Petrol,1800,Automatic,Multan,4200000.0
+2026-12-10,12147597,Changan,Alsvin 1.5L DCT Lumiere,2022,60000,Petrol,1500,Automatic,Multan,3600000.0
+2026-12-10,12063774,Hyundai,Elantra GLS,2022,73000,Petrol,2000,Automatic,Multan,5350000.0
+2026-12-10,12357420,Toyota,Surf SSR-G 3.0D,1996,235000,Diesel,3000,Automatic,Lahore,3650000.0
+2026-12-10,12254859,Honda,City 6th (GM4) Generation 1.5L ASPIRE S CVT,2026,3277,Petrol,1500,Automatic,Multan,6000000.0
+2026-12-10,12357440,Suzuki,Alto VXR AGS,2024,85000,Petrol,660,Automatic,Gujranwala,2850000.0
+2026-12-10,12354932,Suzuki,Wagon R FX Limited,2015,88000,Petrol,660,Automatic,Peshawar,2600000.0
+2026-12-10,12194567,Honda,Civic 8th (FD) Generation VTi Oriel Prosmatec 1.8 i-VTEC,2008,109988,Petrol,1800,Automatic,Faisalabad,2200000.0
+2026-12-10,12357078,Daihatsu,Mira X,2015,70000,Petrol,660,Automatic,Lahore,2650000.0
+2026-12-10,12128425,Suzuki,Cultus Auto Gear Shift,2019,75000,Petrol,1000,Automatic,Islamabad,2995000.0
+2026-12-10,12231700,Suzuki,Alto VXR,2023,56000,Petrol,1000,Manual,Islamabad,2650000.0
+2026-12-10,12357434,Hyundai,Santro Club,2003,85000,Petrol,1000,Manual,Narowal,985000.0
+2026-12-10,12331887,Toyota,Corolla Altis Grande CVT-i 1.8,2019,81000,Petrol,1800,Automatic,Lahore,5700000.0
+2026-12-10,12357429,Toyota,Corolla GLi 1.3 VVTi,2017,117000,Petrol,1300,Manual,Faisalabad,3690000.0
+2026-12-10,12357432,Suzuki,Mehran VX Euro II,2013,10000,Petrol,796,Manual,Rawalpindi,1000000.0
+2026-12-10,12313373,Changan,Oshan X7 FutureSense,2022,23514,Petrol,1500,Automatic,Karachi,6500000.0
+2026-12-10,12357430,Toyota,Avanza Up Spec 1.5,2016,105000,Petrol,1500,Automatic,Islamabad,4400000.0
+2026-12-10,12357428,Suzuki,Mehran VXR,2002,85000,Petrol,800,Manual,Karachi,550000.0
+2026-12-10,12357424,Suzuki,Cultus VXR,2004,100000,Petrol,1000,Manual,Rawalpindi,1050000.0
+2026-12-10,12147626,Honda,Civic Oriel 1.8 i-VTEC CVT,2021,75000,Petrol,1800,Automatic,Multan,6100000.0
+2026-12-10,12286725,Honda,Civic Oriel 1.8 i-VTEC CVT,2021,64000,Petrol,1800,Automatic,Multan,6100000.0
+2026-12-10,12357423,Honda,Civic Oriel 1.8 i-VTEC CVT,2017,92000,Petrol,1800,Automatic,Lahore,4960000.0
+2026-12-10,12357422,Suzuki,Mehran VX Euro II,2016,53097,Petrol,796,Manual,Lahore,1275000.0
+2026-12-10,12357421,Suzuki,Mehran VX,1990,10000,Petrol,800,Manual,Hyderabad,310000.0
+2026-12-10,12357417,Suzuki,Alto VXR Upgraded,2026,2091,Petrol,660,Manual,Lahore,3095000.0
+2026-12-10,12295237,Honda,Vezel Hybrid Z,2019,73000,Hybrid,1500,Automatic,Lahore,6550000.0
+2026-12-10,12240382,Haval,H6 1.5T,2025,18000,Petrol,1500,Automatic,Lahore,8900000.0
+2026-12-10,11631274,Toyota,Fortuner 2.8 Sigma 4,2022,55000,Diesel,2800,Automatic,Lahore,16000000.0
+2026-12-10,11631279,Toyota,Prado 2nd (J90) Generation TX 2.7,2018,75000,Petrol,2700,Automatic,Lahore,22700000.0
+2026-12-10,11338754,Toyota,Land Cruiser ZX Gasoline 3.5L,2022,49000,Petrol,3500,Automatic,Lahore,58000000.0
+2026-12-10,12357407,Suzuki,Alto VXL AGS Upgraded,2025,17000,Petrol,660,Automatic,Lahore,3175000.0
+2026-12-10,12290344,KIA,Stonic EX+,2025,26000,Petrol,1400,Automatic,Lahore,5150000.0
+2026-12-10,12357405,Toyota,Raize Z,2021,96000,Petrol,1000,Automatic,Lahore,5150000.0
+2026-12-10,12357418,Toyota,Corolla GLi 1.3 VVTi,2011,100000,Petrol,1300,Manual,Peshawar,2350000.0
+2026-12-10,12357416,Toyota,Vitz Hybrid F 1.5,2018,82000,Hybrid,1500,Automatic,Faisalabad,4250000.0
+2026-12-10,12357415,Suzuki,Bolan VX Euro II,2018,45000,Petrol,800,Manual,Multan,1500000.0
+2026-12-10,12357412,Toyota,Corolla Altis X Automatic 1.6 Special Edition,2022,25000,Petrol,1600,Automatic,Islamabad,6400000.0
+2026-12-10,12295246,Toyota,Raize Z,2021,29500,Petrol,1000,Automatic,Lahore,6300000.0
+2026-12-10,11549960,Toyota,Prado 2nd (J90) Generation TX 2.7,2021,21000,Petrol,2700,Automatic,Lahore,26000000.0
+2026-12-10,12357414,Toyota,Hilux Surf SSR-X Limited 4.0,1999,125000,Diesel,4000,Automatic,Wah Cantt,4150000.0
+2026-12-10,11797520,Toyota,Land Cruiser ZX Gasoline 3.5L,2023,5100,Petrol,3500,Automatic,Lahore,64000000.0
+2026-12-10,11989745,Tesla,Model 3 Long Range,2023,33000,Electric,75,Automatic,Lahore,15000000.0
+2026-12-10,12077708,Mercedes,Benz C Class C180,2015,64000,Petrol,1600,Automatic,Lahore,13000000.0
+2026-12-10,12295219,MG,ZS Hybrid+ Essence,2026,1,Hybrid,1500,Automatic,Lahore,7965000.0
+2026-12-10,12357409,Honda,Civic 9th (FB) Generation VTi 1.8 i-VTEC,2014,113000,Petrol,1800,Manual,Faisalabad,3175000.0
+2026-12-10,12357378,Toyota,Corolla GLi Automatic 1.3 VVTi,2015,110000,Petrol,1300,Automatic,Sialkot,3210000.0
+2026-12-10,12357408,Honda,Civic Oriel 1.8 i-VTEC CVT,2017,155600,Petrol,1800,Automatic,Dera Ghazi Khan,4550000.0
 2026-12-09,12316219,Suzuki,Cultus VXL,2021,112000,Petrol,1000,Manual,Lahore,2850000.0
 2026-12-09,12353396,Toyota,Fortuner GR-S,2025,19000,Diesel,2800,Automatic,Islamabad,19900000.0
 2026-12-09,12235869,Toyota,Prado TZ-G 2.8L Diesel,2021,12000,Diesel,2800,Automatic,Karachi,4899656.2375
